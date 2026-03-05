@@ -1,0 +1,23 @@
+schema_version = "1.0.0"
+
+id = "retail_display"
+version = "1.0.0"
+name = "Retail Display"
+tagline = "Convert 2D CAD dielines to 3D retail displays with presets, fill, and camera tools"
+maintainer = "Retail Display Team"
+type = "add-on"
+
+# Blender 4.2+ required for extension system; compatible through 5.x
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+category = "Object"
+
+# External Python packages required by the DXF pipeline
+# Users must install these into Blender's Python manually:
+#   <blender_python> -m pip install ezdxf shapely scipy trimesh numpy
+# Blender extensions platform does not auto-install pip packages yet,
+# so these are listed here for documentation purposes.
+# [permissions]
+# network = false
+# files = "import"
